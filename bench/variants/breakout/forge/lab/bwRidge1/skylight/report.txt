@@ -1,0 +1,10 @@
+题集：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\islands\skylight
+基准：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\wake2\solver.exe
+候选：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\bwRidge1\solver.exe
+每题 5000 ms，2 路并行，同题先基准后候选，超时、异常退出和无效答案计 0 分。
+ElapsedMs 为子进程创建到退出的墙钟时间；RunnerElapsedMs 包含启动和收齐输出，不参与计分。
+6 个物理核，12 个逻辑核，开跑前 CPU 负载 68%，批测耗时 177.9 s。
+显示总分 871.599 → 873.003，分差 +1.404
+原始总分 871.5992947210 → 873.0007282278，分差 1.4014335068
+合法 24 → 24 / 24，胜平负 17/0/7
+超时 0 → 0，最慢 4557.0886 → 4548.3643 ms

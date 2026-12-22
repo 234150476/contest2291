@@ -1,0 +1,10 @@
+题集：D:\DevProjectWorkSpace\codeforces\contest2291\bench\suites\data\stress
+基准：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\wake2\solver.exe
+候选：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\bwRidge1\solver.exe
+每题 5000 ms，2 路并行，同题先基准后候选，超时、异常退出和无效答案计 0 分。
+ElapsedMs 为子进程创建到退出的墙钟时间；RunnerElapsedMs 包含启动和收齐输出，不参与计分。
+6 个物理核，12 个逻辑核，开跑前 CPU 负载 62%，批测耗时 44.8 s。
+显示总分 213.362 → 213.639，分差 +0.277
+原始总分 213.3613189052 → 213.6391669893，分差 0.2778480841
+合法 7 → 7 / 7，胜平负 4/3/0
+超时 0 → 0，最慢 4540.0607 → 4523.4301 ms

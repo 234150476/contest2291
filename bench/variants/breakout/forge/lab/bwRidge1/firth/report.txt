@@ -1,0 +1,10 @@
+题集：D:\DevProjectWorkSpace\codeforces\contest2291\bench\suites\data\firth
+基准：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\wake2\solver.exe
+候选：D:\DevProjectWorkSpace\codeforces\contest2291\bench\variants\breakout\forge\lab\bwRidge1\solver.exe
+每题 5000 ms，3 路并行，同题先基准后候选，超时、异常退出和无效答案计 0 分。
+ElapsedMs 为子进程创建到退出的墙钟时间；RunnerElapsedMs 包含启动和收齐输出，不参与计分。
+6 个物理核，12 个逻辑核，开跑前 CPU 负载 62%，批测耗时 382.3 s。
+显示总分 3241.535 → 3243.111，分差 +1.576
+原始总分 3241.5330697199 → 3243.1131339918，分差 1.5800642719
+合法 100 → 100 / 100，胜平负 41/31/28
+超时 0 → 0，最慢 4611.2749 → 4635.407 ms
